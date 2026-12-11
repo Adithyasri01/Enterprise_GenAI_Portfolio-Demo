@@ -108,9 +108,6 @@ These are small synthetic functional test results, not production LLM accuracy o
 
 Python, scikit-learn, pandas, matplotlib, SQLite (Python standard library), ipywidgets, IPython, Jupyter and optional Streamlit. Mermaid is used for documentation diagrams.
 
-## CV-ready description
-
-Developed five Python-based GenAI engineering prototypes covering hybrid retrieval and re-ranking, simulated model routing and caching, controlled agent workflows, conversational SQL analytics and reproducible AI evaluation. Created a common Jupyter/Colab demonstration interface and documented 23 passing checks out of 24 synthetic functional tests.
 
 ## Limitations and roadmap
 
@@ -121,6 +118,3 @@ Developed five Python-based GenAI engineering prototypes covering hybrid retriev
 - Notebook and Streamlit live runtime compatibility have not been verified here.
 - Future work: real provider integration, neural retrieval, held-out evaluations, stronger guardrails, authentication, persistent observability and integrated deployment.
 
-## Publishing
-
-Upload this README, requirements file, master notebook and companion ZIP to your GitHub repository. For easier source browsing, also commit the extracted project folders. Review outputs for secrets or personal information before publishing. No software licence has been selected.
