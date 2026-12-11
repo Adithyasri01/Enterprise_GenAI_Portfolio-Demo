@@ -1,0 +1,10 @@
+# Core notebook and project dependencies
+scikit-learn
+pandas
+matplotlib
+ipywidgets
+ipython
+jupyter
+
+# Optional local Streamlit interfaces
+streamlit
