@@ -1,7 +1,7 @@
 # Enterprise GenAI Engineering Portfolio
 
 **Author:** Adithya Kumar Sridhar  
-**Release:** Enhanced public-benchmark research implementation  
+**Release:** Public- Dataset research implementation  
 **Environment:** Google Colab / Jupyter Notebook / Python  
 **Focus:** Generative AI, Information Retrieval, LLMOps, AI Security, Text-to-SQL and Responsible AI
 
