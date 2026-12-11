@@ -1,4 +1,4 @@
-# Enterprise GenAI Engineering Portfolio
+# Enterprise GenAI Engineering Portfolio Demo
 
 **Author:** Adithya Kumar Sridhar  
 **Version:** 1.0 — local functional baseline  
